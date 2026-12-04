@@ -69,3 +69,5 @@ Bu projede aşağıdaki teknolojiler kullanılmıştır:
 - Bu depoyu çatallayın (fork) ve geliştirmelerinizi yapın.
 - Yeni özellikler eklemek veya hataları düzeltmek için Pull Talepler (Pull Requests) gönderin.
 - Hataları bildirmek veya önerilerde bulunmak için konu (issue) açın.
+
+[![Buy me AI tokens](https://buymeatokens.com/api/badge/renanuya)](https://buymeatokens.com/renanuya?ref=badge)
